@@ -1,0 +1,27 @@
+{
+  "name": "ヒョウカキジュン｜評価規準づくりと文末チェック",
+  "short_name": "ヒョウカキジュン",
+  "description": "単元ごとに3観点（知識・技能／思考・判断・表現／主体的に学習に取り組む態度）の評価規準を書きます。文末の自動チェック：知識は「〜を理解している」、技能は「〜することができる」、思考・判断・表現は「〜することができる／〜している」、主体的な態",
+  "id": "/hyoka-kijun/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#15803d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
